@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OPAL: local data, checkpoints, and predictions
+dataset/*
+!dataset/README.md
+*.pt

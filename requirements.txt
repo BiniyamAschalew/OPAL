@@ -1,0 +1,4 @@
+# Install PyTorch for your CPU/CUDA platform first: https://pytorch.org/get-started/locally/
+torch>=2.0
+torch-geometric>=2.3
+numpy>=1.23
